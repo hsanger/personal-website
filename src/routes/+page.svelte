@@ -1,5 +1,6 @@
 <script>
   import Icon from "#lib/components/Icon.svelte";
+  import kofiBtn from "#lib/assets/support_me_on_kofi_badge_red.png";
   import suroiImg from "#lib/assets/projects/suroi.png";
   import encycloSearchImg from "#lib/assets/projects/encyclosearch.png";
   import secondMemoryImg from "#lib/assets/projects/secondmemory.png";
@@ -102,7 +103,7 @@
     }
   ];
 </script>
-<div class="flex flex-col gap-8 px-4 py-8 max-w-300 mx-auto justify-center text-center">
+<div class="flex flex-col gap-8 px-4 py-8 max-w-260 mx-auto justify-center text-center">
   <section id="intro" class="flex flex-col gap-4 items-center">
     <h1 class="font-bold text-3xl">Hi there! I'm Henry Sanger.</h1>
     <p>Columbus, Ohio-based web/game developer with {new Date().getFullYear() - 2012}+ years programming experience</p>
@@ -123,9 +124,11 @@
       {/each}
     </div>
   </section>
-  <section id="projects">
+  <section id="projects" class="flex flex-col gap-4 items-center">
     <h1 class="font-bold text-3xl">Projects</h1>
-    <div class="mt-4 flex flex-wrap gap-4 justify-center">
+    <p>I've been developing free, open-source software for almost 10 years. If you like what I do, please consider supporting me with a donation. Thanks for checking out my work!</p>
+    <a href="https://ko-fi.com/hasanger" target="_blank"><img src={kofiBtn} width="168" height="89" alt="Support me on Ko-fi" /></a>
+    <div class="flex flex-wrap gap-4 justify-center">
       {#each projects as project}
         <div class="border-2 border-gray-400 rounded-xl flex flex-col gap-2 justify-center items-center p-2 w-80">
           <img src={project.image} width="256" height="144" alt="{project.name} project" />
