@@ -60,7 +60,8 @@
       image: secondMemoryImg,
       skills: ["simple-icons:openjdk"],
       links: [
-        { text: "GitLab", href: "https://gitlab.com/hasanger/secondmemory" }
+        { text: "GitLab", href: "https://gitlab.com/hasanger/secondmemory" },
+        { text: "Website", href: "https://hasanger.gitlab.io/secondmemory-website/index.html" }
       ]
     },
     {
